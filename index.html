@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Electricity Consumption Analysis System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>⚡ Electricity Consumption Analysis</h1>
+        <p>Monitor and analyse electricity usage</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <h2>Electricity Readings</h2>
+
+            <button type="button" id="generateBtn">
+                Generate Random Readings
+            </button>
+
+            <button type="button" id="clearBtn">
+                Clear History
+            </button>
+
+            <form id="readingForm">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+
+                <label for="units">Consumption (kWh)</label>
+                <input type="number" id="units"
+                       min="0" step="0.1" required>
+
+                <button type="submit">Add Reading</button>
+            </form>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Consumption</h3>
+                <p id="total">0 kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Consumption</h3>
+                <p id="average">0 kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Highest Consumption</h3>
+                <p id="highest">0 kWh</p>
+            </div>
+
+            <div class="card">
+                <h3>Lowest Consumption</h3>
+                <p id="lowest">0 kWh</p>
+            </div>
+        </section>
+
+        <section class="charts">
+            <h2>Bar Chart</h2>
+            <canvas id="barChart"></canvas>
+
+            <h2>Line Chart</h2>
+            <canvas id="lineChart"></canvas>
+        </section>
+
+        <section class="readings">
+            <h2>Reading History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Consumption (kWh)</th>
+                    </tr>
+                </thead>
+                <tbody id="readingTable"></tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>⚡ Electricity Consumption Analysis System</h3>
+        <p>Diploma Computer Science Project</p>
+        <p>Data Analytics Project</p>
+    </footer>
+
+</body>
+</html>
