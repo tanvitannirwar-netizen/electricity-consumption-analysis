@@ -10,7 +10,47 @@
     <script src="script.js" defer></script>
 </head>
 <body>
+<div id="welcomePage" style="
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    overflow-y: auto;
+    color: #1e1b4b;
+">
 
+    <h1>⚡ Welcome to Electricity Analysis</h1>
+
+    <p>Monitor, analyse and understand electricity consumption.</p>
+
+    <h2>How to Use</h2>
+
+    <p>1. Generate random readings.</p>
+    <p>2. Or enter your own electricity readings.</p>
+    <p>3. View statistics and charts.</p>
+    <p>4. Check your reading history.</p>
+
+    <button type="button"
+        onclick="document.getElementById('welcomePage').style.display='none'"
+        style="
+            background: #4f46e5;
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        ">
+        Continue to Dashboard
+    </button>
+
+</div>
     <header>
         <h1>⚡ Electricity Consumption Analysis</h1>
         <p>Monitor and analyse electricity usage</p>
